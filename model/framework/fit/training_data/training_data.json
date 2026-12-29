@@ -1,0 +1,42 @@
+{
+  "eos_id": "eos1n4b",
+  "slug": "hdac3-inhibition",
+  "task": "Annotation",
+  "subtask": "Activity prediction",
+  "ml_task": "classification",
+  "status": "extracted",
+  "licence_note": "Licence values are copied from the October record and are under review.",
+  "label_origin": "measured",
+  "negatives": "measured",
+  "training_subset": "train_split",
+  "n_trained": 790,
+  "data_match": "exact",
+  "endpoints": [
+    {
+      "name": "hdac3_inhibition_probability",
+      "status": "extracted",
+      "file": "data/hdac3_inhibition_probability.csv",
+      "n_rows": 790,
+      "n_positives": 533,
+      "label_type": "binarised",
+      "label_rule": "1: HDAC3 IC50 of 1 uM or less; 0: above",
+      "cut_chosen_by": "authors",
+      "n_excluded": 0,
+      "n_dropped": 0,
+      "n_unparseable_smiles": 0,
+      "source": "https://github.com/jwxia2014/HDAC3i-Finder/tree/12d6b28f67f9265ec979d262315ea2018e3de66d/data_for_modeling",
+      "source_key": "HDAC3_train.csv, column Type",
+      "data_license": "CC-BY-4.0",
+      "data_license_source": "https://doi.org/10.1002/minf.202000105",
+      "data_license_basis": "paper-license",
+      "evidence": "The stored file is HDAC3_train.csv. The accuracy saved in the checkpoint is exactly 678/790. In the authors' files, Type is 1 exactly when IC50_mean is 1 or less.",
+      "note": "Test set, not stored: the 198 compounds of HDAC3_test.csv.",
+      "confidence": "high"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and tables)",
+    "collected": "October 2026",
+    "converted": "2026-12-23"
+  }
+}
